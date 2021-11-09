@@ -17,9 +17,11 @@ username ของแอดมิน : admin และ password ของแอ�
 
 ## Product
 ### Persona
-![persona](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/UIFlowAdmin.png)
+![persona](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/persona.jpeg)
 
 ### UI flow
+![UIFlowAdmin](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/UIFlowAdmin.png)
+![UIFlowUser](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/UIFlowUser.png)
 
 ### jMeter
 
