@@ -16,7 +16,7 @@ username ของแอดมิน : admin และ password ของแอ�
 
 ## Product
 # Persona
-![persona](https://drive.google.com/drive/folders/1NbxZCwyG9fiKpZ7icf83Yy6iDb6iXnX-)
+![persona](https://drive.google.com/file/d/1g1C9YQv7JuyViBYAuH60enzsVRdrUvxW/view?usp=sharing)
 
 # UI flow
 
