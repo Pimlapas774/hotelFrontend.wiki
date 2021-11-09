@@ -11,13 +11,14 @@ username ของแอดมิน : admin และ password ของแอ�
 2. ทำการสร้าง Database โดยการสร้าง schema ใน mysql workbench
 3. ทำการรันโปรแกรมทั้งหมดที่ได้ git clone ไป
 
-> [hotel_front on GitHub] (https://github.com/Pimlapas774/hotel_front)
+> [hotelFrontend on GitHub] (https://github.com/Pimlapas774/hotelFrontend)
 
 > [hotel-back on GitHub] (https://github.com/Pimlapas774/hotel-back)
 
 ## Product
 ### Persona
-![persona](https://drive.google.com/file/d/1g1C9YQv7JuyViBYAuH60enzsVRdrUvxW/view?usp=sharing)
+![persona](https://imgur.com/a/tkuX9Fl)
+
 ### UI flow
 
 ### Process
