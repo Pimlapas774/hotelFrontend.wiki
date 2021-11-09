@@ -17,6 +17,7 @@ username ของแอดมิน : admin และ password ของแอ�
 
 ## Product
 ### Persona
+![persona](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/UIFlowAdmin.png)
 
 ### UI flow
 
