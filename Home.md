@@ -1,4 +1,4 @@
-### Hotel Booking Application
+# Hotel Booking Application
 
 > Project for 01418471 Software Engineering, Computer Science, KU.
 
@@ -12,15 +12,15 @@ username ของแอดมิน : admin และ password ของแอ�
 3. ทำการรันโปรแกรมทั้งหมดที่ได้ git clone ไป
 
 > [hotel_front on GitHub] (https://github.com/Pimlapas774/hotel_front)
+
 > [hotel-back on GitHub] (https://github.com/Pimlapas774/hotel-back)
 
 ## Product
-# Persona
-![persona](https://drive.google.com/file/d/1g1C9YQv7JuyViBYAuH60enzsVRdrUvxW/view?usp=sharing)
+### Persona
 
-# UI flow
+### UI flow
 
-## Process
+### Process
 https://nawareek.atlassian.net/jira/software/projects/HB/boards/2
 
 ## สมาชิกในกลุ่ม
