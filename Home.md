@@ -17,7 +17,6 @@ username ของแอดมิน : admin และ password ของแอ�
 
 ## Product
 ### Persona
-![persona](https://imgur.com/a/tkuX9Fl)
 
 ### UI flow
 
