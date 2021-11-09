@@ -24,6 +24,20 @@ username ของแอดมิน : admin และ password ของแอ�
 ![UIFlowUser](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/UIFlowUser.png)
 
 ### jMeter
+HTTP Request GET All Booking
+![RequestGETAllBooking](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/HTTP-RequestGETAllBooking.jpeg)
+HTTP Request GET in Admin
+![RequestGETInAdmin](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/HTTP-RequestGETInAdmin.jpeg)
+HTTP Request POST Booking
+![RequestPOSTBooking](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/HTTP-RequestPOSTBooking.jpeg)
+View Results Tree
+![View Results Tree](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/View%20Results%20Tree.jpeg)
+Summary Report
+![Summary Report](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/Summary%20Report.jpeg)
+Graph Results
+![Graph Results](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/Graph%20Results.jpeg)
+Response Time Graph
+![Response Time Graph](https://github.com/Pimlapas774/hotelFrontend/blob/master/img/Response%20Time%20Graph.jpeg)
 
 ### Process
 https://nawareek.atlassian.net/jira/software/projects/HB/boards/2
